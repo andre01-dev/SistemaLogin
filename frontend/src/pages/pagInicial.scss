@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.pagina-inicial-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0d0d0d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-inicial {
+    background: #1a1a1a; 
+    padding: 40px;
+    border-radius: 14px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 0 25px rgba(128, 0, 255, 0.25); 
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.card-inicial h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #e0e0e0;
+}
+
+.card-inicial h1 span {
+    color: #b066ff;
+    font-weight: bold;
+}
+
+.btn-sair {
+    background: #b066ff;  
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.25s ease;
+}
+
+.btn-sair:hover {
+    background: #8c00ff; 
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

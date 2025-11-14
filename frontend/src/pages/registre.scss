@@ -1,0 +1,71 @@
+.container-registrar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f6f8;
+    font-family: "Poppins", sans-serif;
+}
+
+.card-registrar {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-registrar h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.card-registrar a {
+    color: #6a5acd;
+    text-decoration: none;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.card-registrar a:hover {
+    text-decoration: underline;
+}
+
+.card-registrar input {
+    display: flex;
+    margin-bottom: 15px;
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.2s;
+}
+
+.card-registrar input:focus {
+    border-color: #6a5acd;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.3);
+}
+
+.card-registrar button {
+    width: 320px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #6a5acd;
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 10px;
+}
+
+.card-registrar button:hover {
+    background: #6a5acd;
+}
+

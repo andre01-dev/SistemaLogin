@@ -1,0 +1,106 @@
+.adm-container {
+    width: 100%;
+    min-height: 100vh;
+    background: #0d0d0d;
+    color: #ffffff;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.adm-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.adm-header h1 {
+    color: #a050ff;
+    font-size: 28px;
+}
+
+.logout {
+    padding: 8px 16px;
+    background: transparent;
+    border: 2px solid #a050ff;
+    border-radius: 6px;
+    color: #a050ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #a050ff;
+    color: #0d0d0d;
+}
+
+.titulo-lista {
+    margin-top: 60px;
+    color: #c28aff;
+
+}
+
+.lista-usuarios {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.usuario-card {
+    background: #1a1a1a;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #3d0066;
+    box-shadow: 0 0 6px rgba(160, 80, 255, 0.2);
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.usuario-card:hover {
+    background: #260040;
+}
+
+.sem-usuarios {
+    color: #777;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.lista-usuarios {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.usuario-card {
+    background: #1a1a1a;
+    border-left: 4px solid #a259ff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.usuario-card:hover {
+    background: #242424;
+    transform: translateX(5px);
+}
+
+.user-name {
+    font-size: 1.3rem;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.user-email {
+    font-size: 1rem;
+    color: #b883ff;
+    margin-top: 3px;
+}
+.totalUsuarios{
+    margin-bottom: 40px;
+    margin-top: 10px;
+}
